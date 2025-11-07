@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../css/tiendaCss.css">
+  <script src="../js/tienda.js" defer></script>
+  <title>Tienda Online</title>
+</head>
+
+<body>
+
+  <div class="titulos">
+    <img src="../img/logo elefante 1.png" alt="Logo ZooNatura" class="logo">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="mapa.html">Mapa</a>
+      <a href="animales.html" class="activo">Animales</a>
+      <a href="tienda.html">Tienda</a>
+
+      <div class="dropdown">
+        <a href="#">Visita</a>
+        <div class="submenu">
+          <a href="horarios.html">Horarios</a>
+          <a href="entradas.html">Entradas</a>
+        </div>
+      </div>
+
+      <a href="noticias.html">Noticias y Eventos</a>
+    </nav>
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+
+  <nav class="main-nav"> <!-- NAV PRINCIPAL DE LA TIENDA -->
+    <a href="#PELUCHES">Peluches</a>
+    <a href="#ROPA">Ropa</a>
+    <a href="#BEBIDAS">Bebidas</a>
+    <a href="#ACCESORIOS">Accesorios</a>
+    <!-- Botón de cesta -->
+    <button class="carrito" onclick="toggleCesta()">
+      <img src="../img/carro.png" alt="Carrito de Compras">
+      <br><span id="totalCesta">(0€ - 0)</span>
+    </button>
+  </nav>
+
+
+  <!-- Barra de búsqueda -->
+  <div id="search-container">
+    <input type="text" id="search-box" placeholder="Buscar producto...">
+    <button id="search-button" onclick="goToSearch()">Buscar</button>
+  </div>
+
+  <section>
+    <div class="peluches-nav" id="PELUCHES">
+      <img src="../img/peluches.png" alt="peluches Logo" class="peluches-logo">
+    </div>
+
+    <div class="product">
+      <img src="../img/peldel.jpg" alt="Producto 2">
+      <h2>Peluche de delfín</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de delfín', 20, '../img/peldel.jpg')">Agregar al carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/lobo.jpg" alt="Producto 2">
+      <h2>Peluche de lobo</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de lobo', 20, '../img/lobo.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+
+    </div>
+
+    <div class="product">
+      <img src="../img/pelpa.jpg" alt="Producto 2">
+      <h2>Peluche de oso panda</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de oso panda', 20, '../img/pelpa.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/zorro.jpg" alt="Producto 2">
+      <h2>Peluche de zorro</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de zorro', 20, '../img/zorro.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/oveja.jpg" alt="Producto 2">
+      <h2>Peluche de oveja</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de oveja', 20, '../img/oveja.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/ciervo.jpg" alt="Producto 2">
+      <h2>Peluche de ciervo</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de ciervo', 20, '../img/ciervo.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/pelmo.jpg" alt="Producto 2">
+      <h2>Peluche de mono</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de mono', 20, '../img/pelmo.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/buho.jpg" alt="Producto 2">
+      <h2>Peluche de buho</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de buho', 20, '../img/buho.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/mapache.jpg" alt="Producto 2">
+      <h2>Peluche de mapache</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de mapache', 20, '../img/mapache.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/ping.jpg" alt="Producto 2">
+      <h2>Peluche de pingüino</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de pingüino', 20, '../img/ping.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/pelce.jpg" alt="Producto 2">
+      <h2>Peluche de cebra</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de cebra', 20, '../img/pelce.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+    <div class="product">
+      <img src="../img/nutria.jpg" alt="Producto 2">
+      <h2>Peluche de nutria</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Peluche de nutria', 20, '../img/nutria.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <section>
+    <div class="ropa-nav" id="ROPA">
+      <img src="../img/ropa.png" alt="Ropa Logo" class="ropa-logo">
+    </div>
+    </div>
+    <div class="product">
+      <img src="../img/sud1.jpg" alt="Producto 2">
+      <h2> Sudadera de oso</h2>
+      <p>Precio: 18€</p>
+      <button onclick="agregarAlCarrito('Sudadera de oso', 18, '../img/sud1.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/sud2.jpg" alt="Producto 2">
+      <h2>Sudadera de lobo</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Sudadera de lobo', 20, '../img/sud2.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/sud3.jpg" alt="Producto 2">
+      <h2>Sudadera de león</h2>
+      <p>Precio: 16€</p>
+      <button onclick="agregarAlCarrito('Sudadera de león', 16, '../img/sud3.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+    <div class="product">
+      <img src="../img/sud4.jpg" alt="Producto 2">
+      <h2>Sudadera de cebra</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Sudadera de cebra', 20, '../img/sud4.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/cam1.jpg" alt="Producto 2">
+      <h2>Camiseta de animales</h2>
+      <p>Precio: 8€</p>
+      <button onclick="agregarAlCarrito('Camiseta de animales', 8, '../img/cam1.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/cam2.png" alt="Producto 2">
+      <h2>Camiseta de oveja</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Camiseta de oveja', 10, '../img/cam2.png')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/cam3.jpg" alt="Producto 2">
+      <h2>Camisetade león</h2>
+      <p>Precio: 12€</p>
+      <button onclick="agregarAlCarrito('Camiseta de león', 12, '../img/cam3.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/cam4.jpg" alt="Producto 2">
+      <h2>Camiseta de oso panda</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Camiseta de oso panda', 10, '../img/cam4.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/gorra1.jpg" alt="Producto 2">
+      <h2>Gorra de caballo</h2>
+      <p>Precio: 15€</p>
+      <button onclick="agregarAlCarrito('Gorra de caballo', 15, '../img/gorra1.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/gorra2.jpg" alt="Producto 2">
+      <h2>Gorra de mapache</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Gorra de mapache', 10, '../img/gorra2.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/gorra3.jpg" alt="Producto 2">
+      <h2>Gorra de tigre</h2>
+      <p>Precio: 8€</p>
+      <button onclick="agregarAlCarrito('Gorra de tigre', 8, '../img/gorra3.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/gorra4.jpg" alt="Producto 2">
+      <h2>Gorra de lobo</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Gorra de lobo', 10, '../img/gorra4.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <section>
+    <div class="bebidas-nav" id="BEBIDAS">
+      <img src="../img/bebidas.png" alt="Logo bebidas">
+    </div>
+    <div class="product">
+      <img src="../img/tazoso.jpg" alt="Producto 2">
+      <h2>Taza de oso</h2>
+      <p>Precio: 12€</p>
+      <button onclick="agregarAlCarrito('Taza de oso', 12, '../img/tazoso.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/tazorro.jpg" alt="Producto 2">
+      <h2>Taza de zorro</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Taza de zorro', 10, '../img/tazorro.jpg')">Agregar al
+        Carrito</button><!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/tazaele.jpg" alt="Producto 2">
+      <h2>Taza de elefante</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Taza de elefante', 10, '../img/tazaele.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+    <div class="product">
+      <img src="../img/tazaloro.jpg" alt="Producto 2">
+      <h2>Taza de loro</h2>
+      <p>Precio: 8€</p>
+      <button onclick="agregarAlCarrito('Taza de loro', 8, '../img/tazaloro.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/bottigre.jpg" alt="Producto 2">
+      <h2>Botella de tigre</h2>
+      <p>Precio: 15€</p>
+      <button onclick="agregarAlCarrito('Botella de tigre', 15, '../img/bottigre.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/botji.jpg" alt="Producto 2">
+      <h2>Botella de jirafa</h2>
+      <p>Precio: 15€</p>
+      <button onclick="agregarAlCarrito('Botella de jirafa', 15, '../img/botji.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/botoso.jpg" alt="Producto 2">
+      <h2>Botella de oso</h2>
+      <p>Precio: 15€</p>
+      <button onclick="agregarAlCarrito('Botella de oso', 15, '../img/botoso.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/botpanda.jpg" alt="Producto 2">
+      <h2>Botella de oso panda</h2>
+      <p>Precio: 15€</p>
+      <button onclick="agregarAlCarrito('Botella de oso panda', 15, '../img/botpanda.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/vama.jpg" alt="Producto 2">
+      <h2>Vasos de mapache</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Vasos de mapache', 10, '../img/vama.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/vaoso.jpg" alt="Producto 2">
+      <h2>Vasos de oso</h2>
+      <p>Precio: 8,5€</p>
+      <button onclick="agregarAlCarrito('Vasos de oso', 8.5, '../img/vaoso.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/vatu.jpg" alt="Producto 2">
+      <h2>Vasos de tucán</h2>
+      <p>Precio: 10€</p>
+      <button onclick="agregarAlCarrito('Vasos de tucán', 10, '../img/vatu.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/vapa.jpg" alt="Producto 2">
+      <h2>Vasos de pájaros</h2>
+      <p>Precio: 11€</p>
+      <button onclick="agregarAlCarrito('Vasos de pájaros', 11, '../img/vapa.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <section>
+    <div class="accesorios-nav" id="ACCESORIOS">
+      <img src="../img/accesorios.png" alt="accesorios Logo" class="accesorios-logo">
+    </div>
+    <div class="product">
+      <img src="../img/colji.jpg" alt="Producto 2">
+      <h2>Colgante de jirafa</h2>
+      <p>Precio: 14,5€</p>
+      <button onclick="agregarAlCarrito('Colgante de jirafa', 14.5, '../img/accesorios.png')">Agregar al
+        Carrito</button> <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/coldel.jpg" alt="Producto 2">
+      <br>
+      <br>
+      <h2>Colgante de delfín</h2>
+      <p>Precio: 12€</p>
+      <button onclick="agregarAlCarrito('Colgante de delfín', 12, '../img/coldel.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/colele.jpg" alt="Producto 2">
+      <h2>Colgante de elefante</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Princesa Leia', 15, '../img/colele.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/colove.jpg" alt="Producto 2">
+      <h2>Colgando de oveja</h2>
+      <p>Precio: 20€</p>
+      <br>
+      <button onclick="agregarAlCarrito('Colgante de oveja', 20, '../img/colove.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/penbu.jpg" alt="Producto 2">
+      <h2>Pendientes de buho</h2>
+      <p>Precio: 22€</p>
+      <br>
+      <button onclick="agregarAlCarrito('Pendientes de buho', 22, '../img/penbu.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/penpan.jpg" alt="Producto 2">
+      <h2>Pendientes de oso panda</h2>
+      <p>Precio: 17,5€</p>
+      <button onclick="agregarAlCarrito('Pendientes de oso panda', 17.5, '../img/penpan.jpg')">Agregar al
+        Carrito</button> <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/pentor.jpg" alt="Producto 2">
+      <h2>Pendientes de tortuga</h2>
+      <p>Precio: 20€</p>
+      <button onclick="agregarAlCarrito('Pendiente de tortuga', 20, '../img/pentor.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/penpin.jpg" alt="Producto 2">
+      <br>
+      <br>
+      <br>
+      <br>
+      <h2>Pendientes de pingüino</h2>
+      <p>Precio: 15€</p>
+      <button onclick="agregarAlCarrito('Pendiente de pingüino', 15, '../img/penpin.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <section>
+    <div class="product">
+      <img src="../img/pulpat.jpg" alt="Producto 2">
+      <h2>Pulsera de pato</h2>
+      <p>Precio: 6.5€</p>
+      <button onclick="agregarAlCarrito('Pulsera de pato', 6.5, '../img/pulpat.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/pulpin.jpg" alt="Producto 2">
+      <h2>Pulsera de pingüino</h2>
+      <p>Precio: 7,5€</p>
+      <button onclick="agregarAlCarrito('Pulsera de pingüino', 7.5, '../img/pulpin.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+
+    <div class="product">
+      <img src="../img/pulko.jpg" alt="Producto 2">
+      <h2>Pulsera de koala</h2>
+      <p>Precio: 6€</p>
+      <button onclick="agregarAlCarrito('Pulsera de koala', 6, '../img/pulko.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+    <div class="product">
+      <img src="../img/pulfo.jpg" alt="Producto 2">
+      <h2>Pulsera de foca</h2>
+      <p>Precio: 8,50€</p>
+      <button onclick="agregarAlCarrito('Pulsera de foca', 8.50, '../img/pulfo.jpg')">Agregar al Carrito</button>
+      <!-- Boton para añadir producto a la cesta -->
+    </div>
+  </section>
+
+  <div id="Cesta">
+    <button id="cerrarCesta" onclick="toggleCesta();">X</button>
+    <!-- Contenido de la cesta -->
+    <h2>Cesta</h2>
+    <ul id="contenidoCesta">
+      <!-- Aquí se mostrarán los elementos de la cesta -->
+    </ul>
+    <p id="totalPrecioCesta">Precio Total: 0€</p>
+    <!-- Contenedor del formulario que se superpone en la página -->
+    <div id="formulario-overlay">
+      <!-- Formulario de compra -->
+      <form action="/my-handling-form-page" method="post">
+        <!-- Título del formulario -->
+        <h2 class="formu">FORMULARIO DE COMPRA</h2>
+        <br>
+        <br>
+        <!-- Campo para ingresar nombre y apellidos -->
+        <input type="text" placeholder="Nombre y Apellidos" required>
+        <!-- Campo para ingresar el número de teléfono -->
+        <input id="telefono" type="tel" placeholder="Teléfono" maxlength="9" onKeyPress="return soloNumeros(event)"
+          required />
+        <!-- Contenedor para el campo de correo electrónico y el botón de validación -->
+        <div class="input-container">
+          <!-- Campo para ingresar el correo electrónico -->
+          <input type="email" placeholder="E-mail" required />
+          <!-- Botón para validar el formulario -->
+          <button type="submit" class="validar-btn" onclick="validarFormulario()">Validar</button>
+        </div>
+        <!-- Campo para ingresar la dirección -->
+        <input type="text" placeholder="Dirección" required>
+        <!-- Campo para ingresar el código postal -->
+        <input type="text" placeholder="CP" maxlength="5" onKeyPress="return soloNumeros(event)" required />
+        <!-- Campo para ingresar la localidad -->
+        <input type="text" placeholder="Localidad" required>
+        <!-- Campo para ingresar la provincia -->
+        <input type="text" placeholder="Provincia" required>
+        <!-- Campo para ingresar el DNI -->
+        <input type="text" id="dniInput" placeholder="DNI" maxlength="9" required>
+        <!-- Botón para enviar el formulario -->
+        <button type="button" onclick="enviarFormulario()">Enviar</button>
+        <!-- Botón para cerrar el formulario -->
+        <button type="button" onclick="cerrarFormulario()">Cerrar</button>
+      </form>
+    </div>
+    <button class="rellenarFormulario" id="rellenarFormularioBtn" type="button"
+      onclick="mostrarFormularioOverlay()">Rellenar el formulario</button>
+  </div>
+  <button onclick="scrollToTop()" id="scrollToTopBtn" title="Go to top"></button>
+</body>
+
+</html>

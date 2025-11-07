@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animales - ZooNatura</title>
+  <link rel="stylesheet" href="../css/Estilos.css">
+  <link rel="icon" type="image/x-icon" href="../img/logo panda1.png">
+  <script src="../js/animales.js" defer></script>
+</head>
+
+<body>
+
+  <div class="titulos">
+    <img src="../img/logo elefante 1.png" alt="Logo ZooNatura" class="logo">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="mapa.html">Mapa</a>
+      <a href="animales.html" class="activo">Animales</a>
+      <a href="tienda.html">Tienda</a>
+  
+      <div class="dropdown">
+        <a href="#">Visita</a>
+        <div class="submenu">
+          <a href="horarios.html">Horarios</a>
+          <a href="entradas.html">Entradas</a>
+        </div>
+      </div>
+  
+      <a href="noticias.html">Noticias y Eventos</a>
+    </nav>
+  </div>
+
+  <main class="contenedor-animales">
+    <h1>Animales del Zoo</h1>
+
+    <p class="intro">Haz click en un animal para conocer más sobre él 🐾</p>
+
+    <div class="animales-tipo">
+      <nav>
+        <h2>Mamíferos</h2>
+      </nav>
+    </div>
+    <div class="grid-animales">
+      <div class="animal" data-nombre="León"
+        data-descripcion="El rey de la selva, símbolo de fuerza y poder. Vive en manadas y ruge para marcar su territorio."
+        data-img="../img/leon.jpg" data-audio="../audio/leon.mp3">
+        <img src="../img/leon.jpg" alt="León">
+        <h2>León</h2>
+      </div>
+      <div class="animal" data-nombre="Elefante"
+        data-descripcion="El mamífero terrestre más grande. Tiene una memoria impresionante y forma fuertes lazos familiares."
+        data-img="../img/elefante.jpg" data-audio="../audio/elefante.mp3">
+        <img src="../img/elefante.jpg" alt="Elefante">
+        <h2>Elefante</h2>
+      </div>
+      <div class="animal" data-nombre="Panda"
+        data-descripcion="Animal tranquilo y pacífico, pasa la mayor parte del día comiendo bambú. Símbolo de conservación."
+        data-img="../img/panda.jpg" data-audio="../audio/panda.mp3">
+        <img src="../img/panda.jpg" alt="Panda">
+        <h2>Panda</h2>
+      </div>
+      <div class="animal" data-nombre="Jirafa"
+        data-descripcion="Con su largo cuello alcanza las hojas más altas. Son animales pacíficos que viven en grupos."
+        data-img="../img/jirafa.jpg" data-audio="../audio/jirafa.mp3">
+        <img src="../img/jirafa.jpg" alt="Jirafa">
+        <h2>Jirafa</h2>
+      </div>
+      <div class="animal" data-nombre="Tigre"
+        data-descripcion="Gran felino solitario, sigiloso y poderoso. Cazador nato con un pelaje rayado inconfundible."
+        data-img="../img/tigre.jpg" data-audio="../audio/tigre.mp3">
+        <img src="../img/tigre.jpg" alt="Tigre">
+        <h2>Tigre</h2>
+      </div>
+      <div class="animal" data-nombre="Lobo"
+        data-descripcion="Animal social que vive en manadas. Destaca por su inteligencia, comunicación y espíritu de cooperación."
+        data-img="../img/lobo2.jpg" data-audio="../audio/lobo.mp3">
+        <img src="../img/lobo2.jpg" alt="Lobo">
+        <h2>Lobo</h2>
+      </div>
+      <div class="animal" data-nombre="Chimpancé"
+        data-descripcion="Uno de los animales más inteligentes. Usa herramientas, muestra emociones y vive en comunidades complejas."
+        data-img="../img/mono.jpg" data-audio="../audio/mono.mp3">
+        <img src="../img/mono.jpg" alt="Chimpancé">
+        <h2>Chimpancé</h2>
+      </div>
+      <div class="animal" data-nombre="Oso pardo"
+        data-descripcion="Mamífero fuerte y solitario que hiberna durante el invierno. Se alimenta de frutas, raíces y peces."
+        data-img="../img/oso.jpg" data-audio="../audio/oso.mp3">
+        <img src="../img/oso.jpg" alt="Oso pardo">
+        <h2>Oso pardo</h2>
+      </div>
+      <div class="animal" data-nombre="Leopardo"
+        data-descripcion="Felino ágil y sigiloso, capaz de subir sus presas a los árboles. Su pelaje manchado lo camufla perfectamente."
+        data-img="../img/leopardo.jpg" data-audio="../audio/leopardo.mp3">
+        <img src="../img/leopardo.jpg" alt="Leopardo">
+        <h2>Leopardo</h2>
+      </div>
+      <div class="animal" data-nombre="Rinoceronte"
+        data-descripcion="Animal robusto con uno o dos cuernos. A pesar de su tamaño, puede correr a gran velocidad."
+        data-img="../img/rinoceronte.jpg" data-audio="../audio/rinoceronte.mp3">
+        <img src="../img/rinoceronte.jpg" alt="Rinoceronte">
+        <h2>Rinoceronte</h2>
+      </div>
+      <div class="animal" data-nombre="Cebra"
+        data-descripcion="Con su pelaje a rayas blancas y negras, cada una es única. Vive en manadas en las sabanas africanas."
+        data-img="../img/zebra.jpg" data-audio="../audio/cebra.mp3">
+        <img src="../img/zebra.jpg" alt="Cebra">
+        <h2>Cebra</h2>
+      </div>
+      <div class="animal" data-nombre="Lemur"
+        data-descripcion="Originario de Madagascar, es un primate curioso y social con una larga cola anillada."
+        data-img="../img/lemur.jpg" data-audio="../audio/lemur.mp3">
+        <img src="../img/lemur.jpg" alt="Lemur">
+        <h2>Lemur</h2>
+      </div>
+    </div>
+
+    <div class="animales-tipo">
+      <nav>
+        <h2>Aves</h2>
+      </nav>
+    </div>
+    <div class="grid-animales">
+      <div class="animal" data-nombre="Guacamayo"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/guacamayo.jpg" data-audio="../audio/guacamayo.mp3">
+        <img src="../img/guacamayo.jpg" alt="Guacamayo">
+        <h2>Guacamayo</h2>
+      </div>
+      <div class="animal" data-nombre="Cacatua"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/Cacatua.jpg" data-audio="../audio/cacatua.mp3">
+        <img src="../img/Cacatua.jpg" alt="Cacatua">
+        <h2>Cacatua</h2>
+      </div>
+      <div class="animal" data-nombre="Aratingas del sol"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/amazona.jpg" data-audio="../audio/aratingas.mp3">
+        <img src="../img/amazona.jpg" alt="Aratingas del sol">
+        <h2>Aratingas del sol</h2>
+      </div>
+      <div class="animal" data-nombre="Amazona de frente azul"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/Cotorrita.jpg" data-audio="../audio/frenteazul.mp3">
+        <img src="../img/Cotorrita.jpg" alt="Cacatua">
+        <h2>Amazona de frente azul</h2>
+      </div>
+      <div class="animal" data-nombre="Aguila"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/aguila.jpg" data-audio="../audio/aguila.mp3">
+        <img src="../img/aguila.jpg" alt="Aguila">
+        <h2>Águila</h2>
+      </div>
+      <div class="animal" data-nombre="Búho Real"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/buho2.jpg" data-audio="../audio/buho.mp3">
+        <img src="../img/buho2.jpg" alt="Búho Real">
+        <h2>Búho Real</h2>
+      </div>
+      <div class="animal" data-nombre="Pigargo europeo"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/Pigargo europeo.jpg" data-audio="../audio/pigargo.mp3">
+        <img src="../img/Pigargo europeo.jpg" alt="Pigargo europeo">
+        <h2>Pigargo europeo</h2>
+      </div>
+      <div class="animal" data-nombre="Pelícano rosado"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/Pelícano rosado.jpg" data-audio="../audio/pelicano.mp3">
+        <img src="../img/Pelícano rosado.jpg" alt="Pelícano rosado">
+        <h2>Pelícano rosado</h2>
+      </div>
+      <div class="animal" data-nombre="Avestruz"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/Avestruz.jpg" data-audio="../audio/avestruz.mp3">
+        <img src="../img/Avestruz.jpg" alt="Avestruz">
+        <h2>Avestruz</h2>
+      </div>
+      <div class="animal" data-nombre="Buitre Leonado"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/Buitre.jpg" data-audio="../audio/buitre.mp3">
+        <img src="../img/Buitre.jpg" alt="Buitre">
+        <h2>Buitre Leonado</h2>
+      </div>
+      <div class="animal" data-nombre="Flamenco Caribeño"
+        data-descripcion="Ave tropical de colores vivos y gran inteligencia. Puede imitar sonidos y formar fuertes vínculos con su pareja."
+        data-img="../img/Flamenco.jpg" data-audio="../audio/flamenco.mp3">
+        <img src="../img/Flamenco.jpg" alt="Flamenco Caribeño">
+        <h2>Flamenco Caribeño</h2>
+      </div>
+      <div class="animal" data-nombre="Pingüino"
+        data-descripcion="Ave Águila Arpía es considerada la más poderosa y una de las más grandes."
+        data-img="../img/pinguinojpg.jpg" data-audio="../audio/pinguino.mp3">
+        <img src="../img/pinguinojpg.jpg" alt="Pingüino">
+        <h2>Pingüino</h2>
+      </div>
+    </div>
+
+    <!-- Sección Animales Acuáticos -->
+    <div class="animales-tipo">
+      <nav>
+        <h2>Animales acuáticos</h2>
+      </nav>
+    </div>
+    <div class="grid-animales">
+      <div class="animal" data-nombre="Tiburón Toro"
+        data-descripcion="Reptil acuático de gran tamaño con una poderosa mandíbula." data-img="../img/Tiburón.jpg">
+        <img src="../img/Tiburón.jpg" alt="Tiburón Toro">
+        <h2>Tiburón Toro</h2>
+      </div>
+      <div class="animal" data-nombre="Pez-payaso"
+        data-descripcion="Pez tropical colorido que vive entre anémonas. Popular por la película 'Buscando a Nemo'."
+        data-img="../img/Pez-payaso.jpg">
+        <img src="../img/Pez-payaso.jpg" alt="Pez-payaso">
+        <h2>Pez payaso</h2>
+      </div>
+      <div class="animal" data-nombre="Mero Gigante"
+        data-descripcion="Uno de los peces más grandes del arrecife. Se alimenta de crustáceos y peces pequeños."
+        data-img="../img/mero.jpg">
+        <img src="../img/mero.jpg" alt="Mero Gigante">
+        <h2>Mero Gigante</h2>
+      </div>
+      <div class="animal" data-nombre="Delfín"
+        data-descripcion="Mamífero marino muy inteligente y social. Utiliza sonidos para comunicarse."
+        data-img="../img/delfin.jpg" data-audio="../audio/delfin.mp3">
+        <img src="../img/delfin.jpg" alt="Delfín">
+        <h2>Delfín</h2>
+      </div>
+      <div class="animal" data-nombre="Orca"
+        data-descripcion="Depredador tope de los océanos, también conocido como 'ballena asesina'."
+        data-img="../img/orcajpg.jpeg" data-audio="../audio/orca.mp3">
+        <img src="../img/orcajpg.jpeg" alt="Orca">
+        <h2>Orca</h2>
+      </div>
+      <div class="animal" data-nombre="Foca"
+        data-descripcion="Mamífero marino con cuerpo hidrodinámico. Pasa gran parte del tiempo en el agua."
+        data-img="../img/foca.jpg" data-audio="../audio/foca.mp3">
+        <img src="../img/foca.jpg" alt="Foca">
+        <h2>Foca</h2>
+      </div>
+      <div class="animal" data-nombre="Pez cabeza de león"
+        data-descripcion="Pez con espinas venenosas y aletas decorativas. Originario del Indo-Pacífico."
+        data-img="../img/pez-cabeza.jpg">
+        <img src="../img/pez-cabeza.jpg" alt="Pez cabeza de león">
+        <h2>Pez cabeza de león</h2>
+      </div>
+      <div class="animal" data-nombre="Pez león"
+        data-descripcion="Pez depredador exótico con largas aletas y espinas venenosas." data-img="../img/pezleon.jpg">
+        <img src="../img/pezleon.jpg" alt="Pez león">
+        <h2>Pez león</h2>
+      </div>
+    </div>
+    <div class="animales-tipo">
+      <nav>
+        <h2>Reptiles</h2>
+      </nav>
+    </div>
+    <div class="grid-animales">
+      <div class="animal" data-nombre="Cocodrilo del Nilo"
+        data-descripcion="Reptil acuático de gran tamaño con una poderosa mandíbula. Puede vivir tanto en agua dulce como salada."
+        data-img="../img/cocodrilo.jpg" data-audio="../audio/crocodile.mp3">
+        <img src="../img/cocodrilo.jpg" alt="Cocodrilo del Nilo">
+        <h2>Cocodrilo del Nilo</h2>
+      </div>
+      <div class="animal" data-nombre="Iguana verde"
+        data-descripcion="Reptil herbívoro que vive en zonas tropicales. Es experto en trepar árboles y puede nadar muy bien."
+        data-img="../img/iguana.jpg" data-audio="../audio/iguana.mp3">
+        <img src="../img/iguana.jpg" alt="Iguana verde">
+        <h2>Iguana verde</h2>
+      </div>
+      <div class="animal" data-nombre="Serpiente pitón"
+        data-descripcion="Una de las serpientes más grandes del mundo. No es venenosa, pero mata a sus presas por constricción."
+        data-img="../img/serpiente.jpeg" data-audio="../audio/serpiente.mp3">
+        <img src="../img/serpiente.jpeg" alt="Serpiente pitón">
+        <h2>Serpiente pitón</h2>
+      </div>
+      <div class="animal" data-nombre="Camaleón"
+        data-descripcion="Reptil famoso por cambiar de color para camuflarse o expresar su estado de ánimo."
+        data-img="../img/Camaleón.jpg" data-audio="../audio/camaleon.mp3">
+        <img src="../img/Camaleón.jpg" alt="Camaleón">
+        <h2>Camaleón</h2>
+      </div>
+      <div class="animal" data-nombre="Tortuga gigante"
+        data-descripcion="Vive muchos años y se mueve lentamente. Su caparazón duro la protege de los depredadores."
+        data-img="../img/tortuga.jpg" data-audio="../audio/tortuga.mp3">
+        <img src="../img/tortuga.jpg" alt="Tortuga gigante">
+        <h2>Tortuga gigante</h2>
+      </div>
+      <div class="animal" data-nombre="Varano de Komodo"
+        data-descripcion="El lagarto más grande del mundo. Puede medir hasta 3 metros y tiene una mordida venenosa."
+        data-img="../img/Komodo.jpg" data-audio="../audio/dragonkomodo.mp3">
+        <img src="../img/Komodo.jpg" alt="Varano de Komodo">
+        <h2>Varano de Komodo</h2>
+      </div>
+      <div class="animal" data-nombre="Serpiente coral"
+        data-descripcion="Pequeña serpiente de vivos colores rojos, amarillos y negros. Es venenosa pero muy tímida."
+        data-img="../img/serpiente-coral.jpg" data-audio="../audio/coral.mp3">
+        <img src="../img/serpiente-coral.jpg" alt="Serpiente coral">
+        <h2>Serpiente coral</h2>
+      </div>
+
+      <div class="animal" data-nombre="Gecko leopardo"
+        data-descripcion="Reptil nocturno con piel moteada. Muy popular como mascota por su carácter tranquilo."
+        data-img="../img/Gecko-leopardo.jpg" data-audio="../audio/gecko.mp3">
+        <img src="../img/Gecko-leopardo.jpg" alt="Gecko leopardo">
+        <h2>Gecko leopardo</h2>
+      </div>
+    </div>
+
+  </main>
+
+  <div id="modal-animal" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar">&times;</span>
+      <img id="modal-img" src="" alt="Imagen del animal">
+      <audio id="audio-animal" style="display: none;"></audio>
+      <h2 id="modal-nombre"></h2>
+      <p id="modal-descripcion"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Políticas de privacidad</p>
+    <p>CONTACTOS: <a href="#">Email</a> | <a href="#">Teléfono</a></p>
+    <p>Síguenos en:
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </p>
+  </footer>
+
+
+</body>
+
+</html>

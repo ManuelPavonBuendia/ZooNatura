@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZooNatura</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo panda1.png">
+    <link rel="stylesheet" href="../css/Estilos.css" />
+    <script src="../js/home.js" defer></script>
+
+</head>
+
+<body>
+    <div class="titulos">
+        <img src="../img/logo elefante 1.png" alt="Logo ZooNatura" class="logo">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="animales.html" class="activo">Animales</a>
+            <a href="tienda.html">Tienda</a>
+
+            <div class="dropdown">
+                <a href="#">Visita</a>
+                <div class="submenu">
+                    <a href="horarios.html">Horarios</a>
+                    <a href="entradas.html">Entradas</a>
+                </div>
+            </div>
+
+            <a href="noticias.html">Noticias y Eventos</a>
+        </nav>
+    </div>
+    <div>
+        <div class="carrusel">
+            <div class="carrusel-item">
+                <img src="../img/elefante.jpg" alt="">
+                <div class="carrusel-overlay">
+                    <p>¡Ya están disponibles las actividades del mes!</p>
+                    <h3><a href="../html/horarios.html">Actividades del mes</a></h3>
+                </div>
+            </div>
+
+            <div class="carrusel-item">
+                <img src="../img/panda.jpg" alt="">
+                <div class="carrusel-overlay">
+                    <p>Encuentra recuerdos y productos exclusivos en nuestra tienda.</p>
+                    <h3><a href="../html/tienda.html">Tienda</a></h3>
+                </div>
+            </div>
+
+            <div class="carrusel-item">
+                <img src="../img/leon.jpg" alt="">
+                <div class="carrusel-overlay">
+                    <p>Compra tus entradas y disfruta del zoológico con tu familia.</p>
+                    <h3><a href="../html/entradas.html">Entradas</a></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <h1 style="text-align:center; margin-top:2rem;">NOVEDADES</h1>
+    <nav class="nav-novedades">
+        <a data-target="bloque1" class="active">Novedad 1</a>
+        <a data-target="bloque2">Novedad 2</a>
+        <a data-target="bloque3">Novedad 3</a>
+    </nav>
+    <div class="contenedor-bloques">
+        <div id="bloque1" class="bloque activo">
+            <img src="../img/zonareptiles.jpeg" alt="Zona interactiva de reptiles">
+            <div>
+                <h2><a href="../html/noticiareptiles.html">Nueva zona interactiva de reptiles</a></h2>
+                <p>Descubre el nuevo espacio con pantallas táctiles y contenido multimedia sobre reptiles.</p>
+            </div>
+        </div>
+
+        <div id="bloque2" class="bloque">
+            <img src="../img/imagencupula2.jpg" alt="Reapertura del aviario">
+            <div>
+                <h2><a href="../html/noticiaaviario.html">Reapertura del aviario</a></h2>
+                <p>El aviario vuelve con más espacio, vegetación real y nuevas medidas de seguridad.</p>
+            </div>
+        </div>
+
+        <div id="bloque3" class="bloque">
+            <img src="../img/veterinario1.jpg" alt="Nueva clínica veterinaria">
+            <div>
+                <h2><a href="../html/noticiaclinica.html">Nueva clínica veterinaria</a></h2>
+                <p>Instalación moderna con quirófano, laboratorio y atención especializada para animales.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Políticas de privacidad</p>
+        <p>CONTACTOS: <a href="#">Email</a> | <a href="#">Teléfono</a></p>
+        <p>Síguenos en:
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+</body>
+
+</html>

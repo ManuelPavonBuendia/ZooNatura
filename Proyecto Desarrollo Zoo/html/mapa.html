@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZooNatura</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo panda1.png">
+    <link rel="stylesheet" href="../css/Estilos.css" />
+    <script src="../js/mapa.js" defer></script>
+
+</head>
+
+<body>
+    <div class="titulos">
+        <img src="../img/logo elefante 1.png" alt="Logo ZooNatura" class="logo">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="animales.html" class="activo">Animales</a>
+            <a href="tienda.html">Tienda</a>
+
+            <div class="dropdown">
+                <a href="#">Visita</a>
+                <div class="submenu">
+                    <a href="horarios.html">Horarios</a>
+                    <a href="entradas.html">Entradas</a>
+                </div>
+            </div>
+
+            <a href="noticias.html">Noticias y Eventos</a>
+        </nav>
+    </div>
+
+    <div class="mapa">
+        <img src="../img/mapa.png" alt="Mapa del Zoo">
+
+        <!-- Marcadores con círculo blanco parpadeante e ícono dentro -->
+        <div class="punto" style="top: 25%; left: 40%;"
+            onclick="mostrar('Sabana:\n\n🦁 Leones\n🦒 Jirafas\n🐘 Elefantes\n🐅 Tigre\n🐺 Lobo\n🦏 Rinoceronte\n🦓 Cebra\n🐆 Leopardo\n🐦 Avestruz')">
+            <img src="../img/mamimeferos.png" alt="Mamíferos">
+        </div>
+        <div class="punto" style="top: 30%; left: 72%;"
+            onclick="mostrar('Bosque Tropical: Monos, \n\n🦜 Guacamayo\n🦜 Cacatúa\n🦜 Aratinga del sol\n🦜 Amazona de frente azul\n🦅 Águila\n🦉 Búho\n🦅 Pigardo europeo\n🦩 Flamenco\n🦤 Pelícano rosado\n🦅 Buitre')">
+            <img src="../img/aves.png" alt="Aves">
+        </div>
+        <div class="punto" style="top: 70%; left: 35%;"
+            onclick="mostrar('Humedales:🐊 Cocodrilo del Nilo\n🦎 Iguana verde\n🐍 Serpiente pitón\n🦎 Camaleón\n🐢 Tortuga gigante\n🦎 Varano de Komodo\n🐍 Serpiente coral\n🦎 Gecko leopardo')">
+            <img src="../img/reptiles.png" alt="Reptiles">
+        </div>
+        <div class="punto" style="top: 75%; left: 70%;"
+            onclick="mostrar('Zona Marina: \n\n🦈 Tiburón toro\n🐠 Pez payaso\n🐟 Mero gigante\n🐬 Delfín\n🐋 Orca\n🦭 Foca\n🐟 Pez cabeza de león\n🐟 Pez león\n🐧 Pingüino')">
+            <img src="../img/peces.png" alt="Peces" style="width: 70%; height: 70%;">
+        </div>
+
+        <div class="punto" style="top: 50%; left: 52%;" onclick="mostrar('Tienda: Recuerdos, Juguetes y Snacks')">
+            <img src="../img/tienda.png" alt="Tienda" style="width: 70%; height: 70%;">
+        </div>
+    </div>
+
+    <div id="popup" class="popup">
+        <p id="texto"></p>
+        <button onclick="cerrar()">Cerrar</button>
+    </div>
+
+    <footer>
+        <p>Políticas de privacidad</p>
+        <p>CONTACTOS: <a href="#">Email</a> | <a href="#">Teléfono</a></p>
+        <p>Síguenos en:
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>

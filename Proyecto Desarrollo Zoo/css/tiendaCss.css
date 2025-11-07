@@ -1,0 +1,625 @@
+.peluches-nav {
+background: linear-gradient(135deg, #9ff8c2, #3cef84);
+color: #ffffff;
+padding: 20px;
+text-align: center;
+width: 100%;
+margin-bottom: 10px;
+font-size: 20px;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.peluches-logo {
+width: 300px; /* Ajusta el tamaño del logo según sea necesario */
+}
+
+
+.ropa-nav {
+background: linear-gradient(135deg, #9ff8c2, #3cef84);
+color: #ffffff;
+padding: 20px;
+text-align: center;
+width: 100%;
+margin-bottom: 10px;
+font-size: 20px;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center; /* Agrega posición relativa para alinear el logo */
+}
+
+.ropa-logo {
+width: 300px; /* Ajusta el tamaño del logo según sea necesario */
+}
+
+.bebidas-nav {
+background: linear-gradient(135deg, #9ff8c2, #3cef84);
+color:#1e42b8;
+padding: 20px;
+text-align: center; /* Añadir esta línea para centrar el texto */
+width: 100%;
+margin-bottom: 10px;
+font-size: 20px;
+border-radius: 10px;
+display: flex; /* Añadir esta línea */
+justify-content: center; /* Añadir esta línea */
+align-items: center; /* Añadir esta línea */
+}
+.bebidas-nav img {
+max-width: 150px; /* Ancho máximo ajustado según tus necesidades */
+height: auto; /* Ajustar altura automáticamente */
+}
+
+
+.accesorios-nav {
+background: linear-gradient(135deg, #9ff8c2, #3cef84);
+color: transparent; /* Oculta el texto */
+padding: 20px;
+text-align: center;
+width: 100%;
+margin-bottom: 10px;
+font-size: 20px;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative; /* Agrega posición relativa para alinear el logo */
+}
+
+.accesorios-logo {
+width: 200px; /* Ajusta el tamaño del logo según sea necesario */
+}
+
+a:hover {
+          font-weight: bold; /* Aquí se hace el texto más grueso al pasar el mouse */
+      }
+
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden; /* Evitar la barra de desplazamiento horizontal */
+  }
+
+  
+  header {
+    background-color:#ffffff ;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 5px;
+    width: 100%;
+  }
+
+.main-nav {
+  background: linear-gradient(135deg, #9ff8c2, #3cef84);
+  padding: 20px;
+  text-align: center;             /* Centra el contenido horizontalmente */
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;      /* Alinea el botón o enlaces a la derecha */
+  align-items: center;
+  border-radius: 10px;            /* Bordes redondeados */
+  margin: 0 20px;  
+  
+                 /* Margen lateral */
+}
+
+/* Botón del carrito dentro del nav principal */
+.main-nav .carrito {
+  background-color: #4CAF50;
+  width: 300px;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 10px;
+  position: relative;
+  margin-right: 10px;  /* Espacio a la derecha */
+  margin-left: 20px;   /* Espacio a la izquierda */
+
+}
+
+.main-nav .carrito:hover:active {
+  background-color: #45a049;
+}
+
+.main-nav .carrito img {
+  width: 30px;
+  height: 30px;
+  margin-right: 5px;
+}
+
+  #Cesta {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: -330px; /* Posición inicial fuera de la pantalla a la izquierda */
+    width: 280px; /* Ancho del panel lateral */
+    height: 100%; /* Altura para ocupar toda la pantalla */
+    transition: left 0.5s ease-in-out; /* Transición suave al abrir/cerrar */
+    z-index: 2;
+  }
+#Cesta {
+  width: 280px;
+  height: 100%;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  left: -330px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column; /* Contenido arriba, botón abajo */
+  padding: 10px;
+  z-index: 2;
+}
+
+#Cesta {
+  width: 280px;
+  height: 100%;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  left: -330px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column; /* Contenido arriba, botón abajo */
+  padding: 10px;
+  z-index: 2;
+}
+
+#contenidoCesta {
+  flex: 1; /* Ocupa todo el espacio disponible */
+  overflow-y: auto; /* Scroll solo para los productos */
+  margin-bottom: 10px; /* Espacio para el botón */
+  padding: 0;
+}
+
+#contenidoCesta li {
+  background-color: #f2f2f2;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 5px;
+  list-style: none;
+  display: block; /* Para que se apilen verticalmente */
+}
+
+#contenidoCesta li button {
+  margin-top: 5px;
+}
+
+#contenidoCesta img {
+  max-width: 80px;
+  max-height: 80px;
+}
+
+/* Botón siempre visible */
+.rellenarFormulario {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex-shrink: 0; /* No se achica */
+}
+
+
+
+  .eliminar {
+    background-color: #ff6666;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-left: 5px;
+  }
+  .eliminar:active {
+background-color: #d13f3f;
+color: white;
+}
+  .incrementar {
+    background-color: #ff6666;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-left: 5px;
+  }
+  .incrementar:active {
+background-color: #d13f3f;
+color: white;
+}
+  .eliminarTodo {
+    background-color: #ff6666;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-left: 5px;
+    background-image: url('img/cubo.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  .eliminarTodo:active {
+background-color: #d13f3f;
+color: white;
+}
+  .rellenarFormulario {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+  }
+  .rellenarFormulario:active {
+background-color: #399539;
+color: white;
+}
+
+  section {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin: 0; /* Elimina el margen predeterminado */
+    width: 100%;
+  }
+
+  .product {
+    background-color: white;
+    padding: 10px;
+    margin: 15px; /* Ajusta el margen entre productos según tus necesidades */
+    border-radius: 35px;
+    box-shadow: 0 0 20px #0e5a12;
+    text-align: center;
+    width: 18%; /* Ancho ajustable según tus necesidades */
+    position: relative;
+  }
+  .product button {
+background-color: #7b99ea; /* Cambia el color de fondo a naranja */
+color: white;
+padding: 15px 30px; /* Ajusta el tamaño del botón */
+border: none;
+cursor: pointer;
+font-size: 20px; /* Ajusta el tamaño del texto */
+border-radius: 10px;
+}
+.product button:active {
+background-color: #1a5cbe; /* Cambia el color de fondo a naranja cuando se hace clic */
+}
+  .product img {
+    max-width: 100%;
+    max-height: 250px; /* Altura ajustable según tus necesidades */
+    object-fit: contain;
+  }
+  
+  .imagen-cesta {
+width: 50px; /* Ajusta el tamaño de la imagen */
+height: auto; /* Mantiene la proporción de la imagen */
+margin-right: 10px; /* Espaciado entre la imagen y el texto */
+}
+  
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 2px solid #fff;
+  border-radius: 5px;
+  background-color: transparent;
+  transition: background-color 0.3s, color 0.3s;
+  margin: 0 125px;
+}
+
+.main-nav a:first-child {
+  margin-left: 200px;
+}
+
+.main-nav a:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+  #scrollToTopBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background-color: #007bff; /* Azul */
+  border: none;
+  border-radius: 50%; /* Para hacerlo circular */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#scrollToTopBtn:hover {
+  background-color: #0056b3; /* Azul más oscuro en hover */
+}
+
+#scrollToTopBtn::before {
+  content: "\2191"; /* Código Unicode para una flecha hacia arriba */
+  font-size: 24px;
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+  .logo {
+border: 10px solid rgb(165, 165, 165); /* Borde blanco de 2px alrededor de la imagen */
+border-radius: 10px;
+
+}
+#cerrarCesta {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px; /* Aumenta el tamaño del botón */
+  font-size: 20px; /* Aumenta el tamaño del texto del botón */
+}
+
+  body.cesta-abierta {
+    overflow-x: hidden; /* Oculta la barra de desplazamiento horizontal */
+    padding-left: 280px; /* Añade espacio a la izquierda para la cesta */
+    transition: padding-left 0.5s ease-in-out; /* Transición suave al abrir/cerrar */
+  }
+  
+  #search-box {
+width: 300px; /* Cambia este valor según lo que necesites */
+padding: 3px;
+margin-top: 10px;
+
+}
+.accion-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+  }
+
+  .accion-buttons button {
+    background-color: #ff6666;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+    margin: 0 5px;
+  }
+  
+  .hover-image {
+    display: none; /* Oculta la imagen por defecto */
+    position: absolute; /* Posición absoluta para superponerla sobre la imagen principal */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .formu {
+    font-weight: 800; /* Otra opción es usar valores como 'bolder' o '600' */
+}
+  #formulario-overlay {
+display: none;
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 400px;
+padding: 60px;
+background-color: rgb(196, 196, 196);
+border-radius: 10px;
+border: 8px solid black; /* Agregamos un borde negro */
+z-index: 1000;
+}
+
+#formulario-overlay input {
+    display: block;
+    width: 250px;
+    height: 100;
+    margin: 10px auto; /* Margen entre los campos */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .input-container {
+position: relative;
+}
+
+.validar-btn {
+position: absolute;
+top: 0;
+right: -10px;
+margin-top: 10px; /* Opcional: Añade espacio entre el botón y el campo de entrada */
+}
+
+
+  .ventana {
+  display: none;
+  position: fixed; 
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  max-width: 90%;
+  height: auto;
+  max-height: 80%;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.ventana h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.ventana input[type="text"]{
+width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.ventana input[type="password"]{
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.ventana button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.ventana button:hover {
+  background-color: #0056b3;
+}
+
+.ventana button:hover:active {
+  background-color: #002e5f;
+}
+
+
+
+
+
+
+
+
+.titulos {
+    background: linear-gradient(135deg, #9ff8c2, #3cef84);
+    padding: 10px 20px;
+    border-bottom: 3px solid #004d40;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    display: flex;          
+    align-items: center;     
+    justify-content:center;
+    gap: 15px; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+    
+}
+
+.titulos .logo {
+    height: 50px;     
+    width: auto;
+    border-radius: 8px; 
+    
+}
+
+.titulos nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.titulos nav a {
+    text-decoration: none;
+    color: #004d40;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.titulos nav a:hover {
+    background-color: #004d40;
+    color: #fff;
+}
+
+.titulos .dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.titulos .dropdown > a {
+  display: inline-block;
+  padding: 8px 15px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #004d40;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+  vertical-align: middle;
+}
+
+.titulos .dropdown > a:hover {
+  background-color: #004d40;
+  color: #fff;
+}
+
+.titulos .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #9ff8c2;
+  border: 2px solid #004d40;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  flex-direction: column;
+  min-width: 160px;
+  z-index: 1000;
+}
+
+.titulos .submenu a {
+  padding: 10px 15px;
+  color: #004d40;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.3s, color 0.3s;
+}
+
+.titulos .submenu a:hover {
+  background-color: #004d40;
+  color: #fff;
+}
+
+.titulos .dropdown:hover .submenu {
+  display: flex;
+}
