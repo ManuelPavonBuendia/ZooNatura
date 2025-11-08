@@ -43,72 +43,74 @@ body {
 }
 
 .titulos nav a:hover {
-    background-color: #004d40;
-    color: #fff;
+  background-color: #004d40;
+  color: #fff;
 }
 
 
-    .nav-novedades {
-        display: flex;
-        gap: 1rem;
-        background: #f0f0f0;
-        padding: 1rem;
-        margin-top: 1rem;
-        justify-content: center;
-        border-radius: 8px;
-    }
+/*HOME: NOVEDADES*/
 
-    .nav-novedades a {
-        cursor: pointer;
-        text-decoration: none;
-        color: #333;
-        padding: 0.5rem 1rem;
-        border-radius: 5px;
-        transition: background 0.3s, color 0.3s;
-        font-weight: bold;
-    }
+.nav-novedades {
+  display: flex;
+  gap: 1rem;
+  background: #f0f0f0;
+  padding: 1rem;
+  margin-top: 1rem;
+  justify-content: center;
+  border-radius: 8px;
+}
 
-    .nav-novedades a:hover,
-    .nav-novedades a.active {
-        background: #ddd;
-    }
+.nav-novedades a {
+  cursor: pointer;
+  text-decoration: none;
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+  font-weight: bold;
+}
 
-    .contenedor-bloques {
-        max-width: 900px;
-        margin: 2rem auto;
-        padding: 1rem;
-        border: 1px solid #ccc;
-        border-radius: 10px;
-        background-color: #fff;
-        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-    }
+.nav-novedades a:hover,
+.nav-novedades a.active {
+  background: #ddd;
+}
 
-    .bloque {
-        display: none;
-        gap: 1rem;
-        align-items: center;
-        transition: transform 0.3s, opacity 0.3s;
-    }
+.contenedor-bloques {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
 
-    .bloque.activo {
-        display: flex;
-    }
+.bloque {
+  display: none;
+  gap: 1rem;
+  align-items: center;
+  transition: transform 0.3s, opacity 0.3s;
+}
 
-    .bloque img {
-        max-width: 200px;
-        border-radius: 10px;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-        transition: transform 0.3s;
-    }
+.bloque.activo {
+  display: flex;
+}
 
-    .bloque img:hover {
-        transform: scale(1.05);
-    }
+.bloque img {
+  max-width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
 
-    .bloque div h2 {
-        margin-bottom: 0.5rem;
-        color: #00695c;
-    }
+.bloque img:hover {
+  transform: scale(1.05);
+}
+
+.bloque div h2 {
+  margin-bottom: 0.5rem;
+  color: #00695c;
+}
 
 .carrusel {
   position: relative;
@@ -124,6 +126,8 @@ body {
   position: absolute;
   inset: 0;
   opacity: 0;
+  pointer-events: none;
+  z-index: 0;
   animation: fade 21s infinite;
 }
 
@@ -138,6 +142,25 @@ body {
 .carrusel-item:nth-child(3) {
   animation-delay: 14s;
 }
+
+@keyframes fade {
+  0%, 100% {
+    opacity: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+  5%, 30% {
+    opacity: 1;
+    z-index: 1;
+    pointer-events: auto;
+  }
+  35% {
+    opacity: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
 
 .carrusel-item img {
   width: 100%;
@@ -154,14 +177,15 @@ body {
   padding: 15px 25px;
   text-align: center;
   width: max-content;
-  background: transparent; /* ✅ SIN fondo */
+  background: transparent;
+  /* ✅ SIN fondo */
 }
 
 .carrusel-item::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(transparent, rgba(0,0,0,0.45));
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.45));
   pointer-events: none;
 }
 
@@ -189,25 +213,6 @@ body {
   color: #9fffd2;
   text-decoration: underline;
 }
-
-@keyframes fade {
-
-  0%,
-  100% {
-    opacity: 0;
-  }
-
-  5%,
-  30% {
-    opacity: 1;
-  }
-
-  35% {
-    opacity: 0;
-  }
-}
-
-
 
 /* Estilo de horarios */
 .calendario-wrapper {
@@ -250,7 +255,7 @@ body {
   background-color: #ffffff;
   border-left: 5px solid #4CAF50;
   border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   animation: fadeIn 0.5s ease-in-out;
 }
 
@@ -277,15 +282,24 @@ body {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .contenedor-animales {
-   max-width: 1200px;
-  margin: 0 auto; /* quita el margen vertical extra */
+  max-width: 1200px;
+  margin: 0 auto;
+  /* quita el margen vertical extra */
   text-align: center;
-  padding: 0.5rem; /* reduce el padding interno */
+  padding: 0.5rem;
+  /* reduce el padding interno */
 }
 
 .contenedor-animales h1 {
@@ -309,7 +323,7 @@ body {
 .animal {
   background-color: #fff;
   border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   padding: 1rem;
   transition: transform 0.3s, box-shadow 0.3s;
   width: 90%;
@@ -318,7 +332,7 @@ body {
 
 .animal:hover {
   transform: translateY(-5px);
-  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
 .animal img {
@@ -344,43 +358,41 @@ body {
   max-width: 300px;
 }
 
+footer {
+  background-color: #004d40;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 2rem;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
 
+footer p,
+footer a {
+  margin: 5px 0;
+  color: #fff;
+  font-weight: bold;
+}
 
+footer a {
+  text-decoration: none;
+  color: #80cbc4;
+  margin: 0 5px;
+  transition: color 0.3s;
+}
 
-    footer {
-        background-color: #004d40;
-        color: #fff;
-        padding: 30px 20px;
-        text-align: center;
-        margin-top: 2rem;
-        border-top-left-radius: 15px;
-        border-top-right-radius: 15px;
-    }
+footer a:hover {
+  color: #ffffff;
+}
 
-    footer p, footer a {
-        margin: 5px 0;
-        color: #fff;
-        font-weight: bold;
-    }
+@media (max-width: 768px) {
+  .nav-novedades {
+    flex-direction: column;
+  }
+}
 
-    footer a {
-        text-decoration: none;
-        color: #80cbc4;
-        margin: 0 5px;
-        transition: color 0.3s;
-    }
-
-    footer a:hover {
-        color: #ffffff;
-    }
-
-    @media (max-width: 768px) {
-        .nav-novedades {
-            flex-direction: column;
-        }
-    }
-
-    /* --- Modal de animales --- */
+/* --- Modal de animales --- */
 .modal {
   display: none;
   position: fixed;
